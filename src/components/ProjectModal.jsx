@@ -99,11 +99,31 @@ const ProjectModal = ({ project, onClose }) => {
                     </div>
 
                     <div className="pm-actions">
+                        {project.url && (
+                            <a
+                                href={project.url}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="btn btn-accent"
+                            >
+                                {project.urlLabel || 'Visit Live Site'} ↗
+                            </a>
+                        )}
+                        {project.secondaryUrl && (
+                            <a
+                                href={project.secondaryUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="btn btn-primary"
+                            >
+                                {project.secondaryLabel || 'Open Companion App'} ↗
+                            </a>
+                        )}
                         <a
                             href={whatsappHref}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="btn btn-accent"
+                            className={`btn ${project.url ? 'btn-secondary' : 'btn-accent'}`}
                         >
                             Request Similar Build on WhatsApp
                         </a>
@@ -116,7 +136,7 @@ const ProjectModal = ({ project, onClose }) => {
                                 if (el) el.scrollIntoView({ behavior: 'smooth' })
                             }}
                         >
-                            Send Project Inquiry
+                            Send Inquiry
                         </button>
                     </div>
                 </div>

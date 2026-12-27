@@ -10,98 +10,110 @@ export const PROJECTS = [
     {
         id: 'zaika',
         title: 'PM Zaika Restaurant',
-        subtitle: 'Online Ordering Platform & Smart QR Suite',
+        subtitle: 'Live Website & Dine-In QR Ordering App',
         category: 'food-ordering',
         categoryLabel: 'Food & Ordering',
         location: 'Patna, Bihar',
         year: '2026',
         featured: true,
         span: 6,
+        url: 'https://www.pmzaikarestaurant.in/',
+        urlLabel: 'Visit pmzaikarestaurant.in',
+        secondaryUrl: 'https://zaika-order.vercel.app/order/default/menu',
+        secondaryLabel: 'Open QR Menu App',
         theme: {
             accent: '#d4a234',
             secondary: '#e8a317',
             surface: '#16120c'
         },
         description:
-            'Full-stack online ordering web app ("Taste Bhi Best Bhi") paired with an in-restaurant QR ordering & ReviewPulse feedback system for authentic Mughlai, Biryani, and Tandoor dining.',
+            'Complete digital dining ecosystem for PM Zaika — combining pmzaikarestaurant.in (online delivery & table reservation) with a dedicated Dine-In & Parcel QR ordering web app with live order tracking.',
         challenge:
-            'PM Zaika needed a zero-commission direct ordering storefront plus an instant tabletop QR experience so dine-in guests could browse live dishes, place orders, and share verified Google reviews.',
+            'PM Zaika needed both a high-trust public restaurant storefront for online delivery/reservations and a lightning-fast dark-mode QR table ordering menu for dine-in guests.',
         solution:
-            'Engineered a Next.js 16 + React 19 storefront with GSAP & Framer Motion micro-interactions, real-time Firebase Firestore store settings, floating cart drawer, Web Push notifications, and a companion QR feedback portal.',
+            'Built two tightly integrated Next.js applications: the flagship restaurant website (10K+ satisfied diners, table booking, gallery) and the zaika-order QR menu app with Dine-In/Parcel switching, loyalty points, and live order tracking.',
         highlights: [
-            'Live menu search, veg/non-veg toggles & category filtering',
-            'Real-time Firestore store open/closed sync & announcements',
-            'Slide-over cart drawer with instant WhatsApp & online checkout',
-            'Companion tabletop QR review drafting & loyalty portal'
+            'Flagship website (pmzaikarestaurant.in) with live kitchen status & table booking',
+            'QR Ordering App (zaika-order) with Dine-In (Table) & Parcel (Pack) modes',
+            'Real-time order tracking (#ORD), loyalty points & smart search/veg/rating filters',
+            'Firebase Firestore live menu sync, floating cart bar & Web Push alerts'
         ],
-        deliverables: ['Ordering Web App', 'Admin & Menu Sync', 'Tabletop QR Suite', 'Web Push Alerts'],
-        tags: ['Next.js 16', 'React 19', 'Firebase', 'GSAP', 'Framer Motion', 'QR Suite'],
+        deliverables: ['Restaurant Website', 'QR Table Ordering App', 'Live Order Tracker', 'Loyalty & Admin Sync'],
+        tags: ['Next.js 16', 'React 19', 'Firebase', 'GSAP', 'Framer Motion', 'Live QR Menu'],
         logo: '/assets/projects/zaika-logo.png',
         photo: '/assets/projects/zaika-biryani.webp',
+        desktopShot: '/assets/projects/pmzaika-web.jpg',
+        mobileShot: '/assets/projects/zaika-order.jpg',
         previewType: 'zaika'
     },
     {
         id: 'badshah',
         title: 'Biryani Badshah',
-        subtitle: 'Ordering Web App, Android App & ReviewPulse',
+        subtitle: 'Guest Feedback Portal, Table Ordering & Android App',
         category: 'food-ordering',
         categoryLabel: 'Food & Ordering',
         location: 'Phulwari Sharif, Patna',
         year: '2026',
         featured: true,
         span: 6,
+        url: 'https://biriyani-badshah.vercel.app/r/biryani-badshah-patna-main',
+        urlLabel: 'Visit Live Portal',
         theme: {
             accent: '#22c55e',
             secondary: '#f59e0b',
             surface: '#0b1911'
         },
         description:
-            'Enterprise restaurant ordering system with hybrid MongoDB + Firebase sync, RBAC admin desk, Telegram kitchen alerts, VIP Loyalty Club, and a Capacitor Android order companion app.',
+            'Royal dining feedback & table ordering portal paired with a full-stack online ordering backend, VIP Loyalty Club, Telegram kitchen alerts, and Capacitor Android order companion app.',
         challenge:
-            'High-volume biryani orders required instantaneous kitchen notifications, multi-role admin control, and a repeatable dine-in review loop without relying on third-party aggregator fees.',
+            'High-volume biryani orders required instantaneous kitchen notifications, direct helpline/complaint resolution, and a 30-second dine-in review & table-ordering flow.',
         solution:
-            'Built a Next.js + MongoDB + Firestore ordering engine with real-time Telegram alerts, Hindi voice/banner announcements, and a native Android Capacitor app alongside a custom-branded ReviewPulse QR system.',
+            'Delivered the live ReviewPulse + Table Ordering portal (biriyani-badshah.vercel.app) backed by MongoDB + Firestore sync, Telegram alerts, and a native Android Capacitor app.',
         highlights: [
-            'Dual-database sync: MongoDB transactional orders + Firestore live state',
-            'Native Android order-alert app packaged with Capacitor',
-            'VIP Loyalty Club, dynamic checkout math & Telegram alerts',
-            'RBAC admin desk & AI-assisted QR review drafting'
+            '30-second 5-question guest feedback & AI-assisted Google review flow',
+            'Direct "Order Food through Table" & admin-direct complaint escalation',
+            'Dual-database sync (MongoDB + Firestore) & native Android Capacitor app',
+            'One-tap helpline copy/call, VIP Loyalty Club & Telegram kitchen alerts'
         ],
-        deliverables: ['Ordering Platform', 'Android App (APK)', 'RBAC Admin Desk', 'ReviewPulse QR'],
-        tags: ['Next.js', 'MongoDB', 'Firebase', 'Capacitor', 'Telegram API', 'Tailwind CSS'],
+        deliverables: ['Live Guest & Table Portal', 'Android Order App', 'RBAC Admin Desk', 'VIP Loyalty & QR'],
+        tags: ['Next.js', 'MongoDB', 'Firebase', 'Capacitor', 'Telegram API', 'ReviewPulse'],
         logo: '/assets/projects/badshah-logo.png',
         photo: '/assets/projects/zaika-biryani.webp',
+        mobileShot: '/assets/projects/badshah-qr.jpg',
         previewType: 'badshah'
     },
     {
         id: 'biryani-station',
-        title: 'Biryani Station',
-        subtitle: 'Digital Menu, Ordering & Restaurant Brand',
+        title: 'Biriyani Station',
+        subtitle: 'Authentic Dum & Kawabs Ordering Platform',
         category: 'food-ordering',
         categoryLabel: 'Food & Ordering',
-        location: 'Hospitality & Dining',
+        location: 'Phulwari Sharif, Patna',
         year: '2026',
         featured: false,
         span: 4,
+        url: 'https://biriyanistation.in/',
+        urlLabel: 'Visit biriyanistation.in',
         theme: {
             accent: '#f97316',
             secondary: '#fbbf24',
             surface: '#19100a'
         },
         description:
-            'Speed-focused digital menu and mobile-first ordering showcase designed for handi and dum biryani lovers, pairing expressive culinary visuals with frictionless table & takeaway ordering.',
+            'Full mobile-first biryani ordering storefront (biriyanistation.in) celebrating slow-fire clay-oven dum biryani and kawabs with persistent bottom navigation, live cart, and order tracking.',
         challenge:
-            'Walk-in and takeaway diners needed an instant, clutter-free menu that loads rapidly on mobile networks and converts appetite straight into confirmed orders.',
+            "Stand out in Patna's competitive biryani market with an atmospheric, app-like mobile storefront that converts hungry visitors straight into cart orders.",
         solution:
-            'Crafted a dark-ember mobile-first menu interface featuring clear portion pricing, combo highlights, quick-add order routing, and tabletop QR integration.',
+            'Crafted biriyanistation.in with rich editorial typography ("Zaiqa Lazeez · Slow Fire"), instant bottom-bar navigation (Home, Menu, Cart, Orders, Sign In), and fast checkout.',
         highlights: [
-            'Mobile-first visual menu spotlighting signature dum & handi biryanis',
-            'Instant half/full portion selector & combo upsell cards',
-            'Direct WhatsApp & counter QR order handoff',
-            'Fast-loading responsive UI built for dine-in & takeaway traffic'
+            'Live production storefront at biriyanistation.in ("Est. 2026 · Patna")',
+            'App-style bottom navigation bar: Home, Menu, Cart badge, Orders & Sign In',
+            'Editorial dark culinary hero showcasing hardwood coal dum cooking',
+            'Fast mobile cart drawer and direct order management flow'
         ],
-        deliverables: ['Brand UI/UX', 'Interactive Menu', 'Express Order Flow', 'QR Integration'],
-        tags: ['React', 'Next.js', 'Tailwind CSS', 'Mobile-First', 'Smart QR'],
+        deliverables: ['Production Web App', 'Brand UI/UX', 'Cart & Order Flow', 'Mobile Navigation'],
+        tags: ['Next.js', 'React', 'Mobile-First', 'E-Commerce', 'Custom Domain'],
+        mobileShot: '/assets/projects/biriyanistation.jpg',
         previewType: 'biryani-station'
     },
     {
@@ -231,7 +243,7 @@ export const PROJECTS = [
     {
         id: 'invoice-manager',
         title: 'Invoice Manager',
-        subtitle: 'Billing, Receivables & PDFKit Engine',
+        subtitle: 'Billing, Receivables & Analytics Dashboard',
         category: 'saas-apps',
         categoryLabel: 'SaaS & Web Apps',
         location: 'Business Operations',
@@ -244,19 +256,20 @@ export const PROJECTS = [
             surface: '#071716'
         },
         description:
-            'Zero-bloat self-hosted invoicing, receivables tracker, and PDFKit document engine powered by Node.js 22 built-in SQLite, JWT auth, audit logs, and automated backups.',
+            'Self-hosted billing, receivables analytics & PDFKit invoice generator with live status breakdown charts, monthly revenue tracking, split payments, staff access, and audit logs.',
         challenge:
             'Managing client retainers, QR/web project invoices, partial payments, and expenses in a fast, private tool without monthly SaaS lock-in.',
         solution:
-            'Engineered an Express + native SQLite web application with instant PDFKit invoice generation, versioned invoice history, expense tracking, and scheduled JSON snapshot backups.',
+            'Engineered an Express + native Node 22 SQLite dashboard with real-time KPIs (invoiced, received, outstanding, net profit), status charts, PDFKit generation, and automated backups.',
         highlights: [
-            'Instant PDFKit invoice generation with itemized taxes & branding',
-            'Native Node 22 SQLite persistence with invoice version history',
-            'JWT authentication, Helmet hardening & rate-limited login',
-            'Automated 24-hour JSON backup snapshots & mobile bottom-nav UI'
+            'Interactive KPIs: Total Invoiced, Received, Outstanding, Overdue & Net Profit',
+            'Live Status Breakdown donut chart & Revenue by Month bar analytics',
+            'Top Customers & Top Products drill-down, Split, Reports & Audit Logs',
+            'Native Node 22 SQLite persistence, JWT auth, PDFKit export & auto-backups'
         ],
-        deliverables: ['Billing Web App', 'PDFKit Engine', 'SQLite Store & Backups', 'Auth & Audit Logs'],
+        deliverables: ['Analytics Dashboard', 'PDFKit Engine', 'SQLite Store & Backups', 'Staff & Audit Logs'],
         tags: ['Node.js 22', 'Express', 'SQLite', 'PDFKit', 'JWT Auth'],
+        desktopShot: '/assets/projects/invoice-dashboard.png',
         previewType: 'invoice'
     },
     {

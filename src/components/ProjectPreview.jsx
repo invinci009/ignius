@@ -5,7 +5,7 @@ import './ProjectPreview.css'
  * Avoids broken screenshots and gives every card an interactive product showcase stage.
  */
 const ProjectPreview = ({ project, enlarged = false }) => {
-    const { previewType, theme, logo, photo, title } = project
+    const { previewType, theme, logo, photo, desktopShot, mobileShot, title } = project
 
     const styleVars = {
         '--pv-accent': theme?.accent || '#00f0ff',
@@ -17,82 +17,72 @@ const ProjectPreview = ({ project, enlarged = false }) => {
         switch (previewType) {
             case 'zaika':
                 return (
-                    <div className="pv-stage pv-zaika">
-                        {photo && <img src={photo} alt={title} className="pv-bg-photo" loading="lazy" />}
-                        <div className="pv-bg-scrim" />
-                        <div className="pv-browser-frame">
+                    <div className="pv-stage pv-zaika pv-dual-stage">
+                        <div className="pv-browser-frame pv-shot-browser">
                             <div className="pv-chrome">
                                 <span className="pv-dots"><i /><i /><i /></span>
-                                <span className="pv-url">pmzaika.in · Live Ordering</span>
-                                <span className="pv-live-pill">OPEN NOW</span>
+                                <span className="pv-url">pmzaikarestaurant.in</span>
+                                <span className="pv-live-pill">LIVE</span>
                             </div>
-                            <div className="pv-zaika-body">
-                                <div className="pv-zaika-left">
-                                    <div className="pv-brand-row">
-                                        {logo && <img src={logo} alt="PM Zaika" className="pv-brand-logo" />}
-                                        <div>
-                                            <div className="pv-mini-kicker">Taste Bhi Best Bhi</div>
-                                            <div className="pv-mini-title">PM Zaika Restaurant</div>
-                                        </div>
-                                    </div>
-                                    <div className="pv-chip-row">
-                                        <span className="pv-chip active">Biryani</span>
-                                        <span className="pv-chip">Mughlai</span>
-                                        <span className="pv-chip">Tandoor</span>
-                                    </div>
-                                    <div className="pv-order-mini">
-                                        <span>Royal Chicken Dum Biryani</span>
-                                        <strong>₹240 · + Add</strong>
-                                    </div>
-                                </div>
-                                <div className="pv-phone-peek">
-                                    <div className="pv-phone-notch" />
-                                    <div className="pv-qr-badge">QR</div>
-                                    <div className="pv-phone-line w70" />
-                                    <div className="pv-phone-line w50" />
-                                    <div className="pv-phone-cta">Cart (2) →</div>
-                                </div>
+                            <div className="pv-shot-frame">
+                                <img
+                                    src={desktopShot || photo}
+                                    alt={`${title} website`}
+                                    className="pv-real-shot pv-shot-top"
+                                    loading="lazy"
+                                />
                             </div>
                         </div>
+
+                        {mobileShot && (
+                            <div className="pv-phone-device pv-phone-floating" aria-hidden="true">
+                                <div className="pv-phone-speaker" />
+                                <img
+                                    src={mobileShot}
+                                    alt={`${title} QR menu app`}
+                                    className="pv-phone-screen"
+                                    loading="lazy"
+                                />
+                            </div>
+                        )}
                     </div>
                 )
 
             case 'badshah':
                 return (
-                    <div className="pv-stage pv-badshah">
-                        {photo && <img src={photo} alt={title} className="pv-bg-photo pv-bg-dim" loading="lazy" />}
-                        <div className="pv-bg-scrim pv-scrim-emerald" />
-                        <div className="pv-browser-frame">
-                            <div className="pv-chrome">
-                                <span className="pv-dots"><i /><i /><i /></span>
-                                <span className="pv-url">biryanibadshah · Web + Android</span>
-                                <span className="pv-live-pill emerald">VIP CLUB</span>
+                    <div className="pv-stage pv-badshah pv-split-phone-stage">
+                        <div className="pv-phone-device pv-phone-main">
+                            <div className="pv-phone-speaker" />
+                            <img
+                                src={mobileShot}
+                                alt={`${title} guest feedback & ordering portal`}
+                                className="pv-phone-screen"
+                                loading="lazy"
+                            />
+                        </div>
+
+                        <div className="pv-side-info-card">
+                            <div className="pv-brand-row">
+                                {logo && <img src={logo} alt="Biryani Badshah" className="pv-brand-logo round-white" />}
+                                <div>
+                                    <div className="pv-mini-kicker emerald">Phulwari Sharif</div>
+                                    <div className="pv-mini-title">Biryani Badshah</div>
+                                </div>
                             </div>
-                            <div className="pv-badshah-grid">
-                                <div className="pv-badshah-card">
-                                    <div className="pv-brand-row">
-                                        {logo && <img src={logo} alt="Biryani Badshah" className="pv-brand-logo round-white" />}
-                                        <div>
-                                            <div className="pv-mini-kicker emerald">Phulwari Sharif</div>
-                                            <div className="pv-mini-title">Biryani Badshah</div>
-                                        </div>
-                                    </div>
-                                    <div className="pv-metric-row">
-                                        <div className="pv-metric">
-                                            <span>Sync</span>
-                                            <strong>Mongo + Fire</strong>
-                                        </div>
-                                        <div className="pv-metric">
-                                            <span>Alerts</span>
-                                            <strong>Telegram + APK</strong>
-                                        </div>
-                                    </div>
+                            <div className="pv-metric-row">
+                                <div className="pv-metric">
+                                    <span>Portal</span>
+                                    <strong>QR + Table Order</strong>
                                 </div>
-                                <div className="pv-android-toast">
-                                    <span className="pv-android-tag">ANDROID ORDER DESK</span>
-                                    <strong>New Handi Order #408</strong>
-                                    <small>Instant sound + Hindi voice alert</small>
+                                <div className="pv-metric">
+                                    <span>Companion</span>
+                                    <strong>Android APK</strong>
                                 </div>
+                            </div>
+                            <div className="pv-android-toast">
+                                <span className="pv-android-tag">LIVE REVIEWPULSE</span>
+                                <strong>4.5 ★ Royal Dining</strong>
+                                <small>30s feedback + instant table menu</small>
                             </div>
                         </div>
                     </div>
@@ -100,29 +90,24 @@ const ProjectPreview = ({ project, enlarged = false }) => {
 
             case 'biryani-station':
                 return (
-                    <div className="pv-stage pv-station">
+                    <div className="pv-stage pv-station pv-split-phone-stage pv-station-split">
                         <div className="pv-ember-glow" />
-                        <div className="pv-browser-frame">
-                            <div className="pv-chrome">
-                                <span className="pv-dots"><i /><i /><i /></span>
-                                <span className="pv-url">biryanistation · Express Menu</span>
-                                <span className="pv-live-pill amber">DUM SPECIAL</span>
-                            </div>
-                            <div className="pv-station-body">
-                                <div className="pv-station-hero">
-                                    <span className="pv-station-badge">PLATFORM #01 · FRESH DUM</span>
-                                    <div className="pv-station-heading">Biryani Station</div>
-                                </div>
-                                <div className="pv-menu-rows">
-                                    <div className="pv-menu-item">
-                                        <span>Hyderabadi Chicken Dum</span>
-                                        <span className="pv-price-pill">Half / Full</span>
-                                    </div>
-                                    <div className="pv-menu-item">
-                                        <span>Special Matka Mutton Biryani</span>
-                                        <span className="pv-price-pill">Order →</span>
-                                    </div>
-                                </div>
+                        <div className="pv-phone-device pv-phone-main">
+                            <div className="pv-phone-speaker" />
+                            <img
+                                src={mobileShot}
+                                alt={`${title} live mobile storefront`}
+                                className="pv-phone-screen"
+                                loading="lazy"
+                            />
+                        </div>
+                        <div className="pv-side-info-card pv-station-side">
+                            <span className="pv-station-badge">BIRIYANISTATION.IN</span>
+                            <div className="pv-station-heading">Zaiqa Lazeez</div>
+                            <p className="pv-mini-sub">Slow dum over hardwood coals &amp; traditional clay oven.</p>
+                            <div className="pv-chip-row">
+                                <span className="pv-chip active">Live Cart</span>
+                                <span className="pv-chip">Orders</span>
                             </div>
                         </div>
                     </div>
@@ -236,25 +221,19 @@ const ProjectPreview = ({ project, enlarged = false }) => {
             case 'invoice':
                 return (
                     <div className="pv-stage pv-invoice">
-                        <div className="pv-browser-frame">
+                        <div className="pv-browser-frame pv-shot-browser pv-invoice-shot-browser">
                             <div className="pv-chrome">
                                 <span className="pv-dots"><i /><i /><i /></span>
-                                <span className="pv-url">◈ Invoice Manager · SQLite</span>
-                                <span className="pv-live-pill teal">PDFKIT</span>
+                                <span className="pv-url">◈ Invoice Manager · Live Dashboard</span>
+                                <span className="pv-live-pill teal">SQLITE + PDF</span>
                             </div>
-                            <div className="pv-invoice-body">
-                                <div className="pv-inv-row">
-                                    <span>INV-2026-08 · Biryani Badshah</span>
-                                    <strong className="paid">PAID</strong>
-                                </div>
-                                <div className="pv-inv-row">
-                                    <span>INV-2026-09 · Lady&apos;s Era NFC</span>
-                                    <strong className="paid">PAID</strong>
-                                </div>
-                                <div className="pv-inv-row">
-                                    <span>INV-2026-10 · PM Zaika Suite</span>
-                                    <strong className="pdf">PDF ↓</strong>
-                                </div>
+                            <div className="pv-shot-frame pv-invoice-shot-frame">
+                                <img
+                                    src={desktopShot}
+                                    alt={`${title} analytics dashboard`}
+                                    className="pv-real-shot pv-shot-top"
+                                    loading="lazy"
+                                />
                             </div>
                         </div>
                     </div>

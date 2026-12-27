@@ -188,6 +188,27 @@
     border-radius: var(--radius-full);
     transform: translateY(12px);
     transition: transform 0.35s ease, background 0.25s ease;
+    text-decoration: none;
+}
+
+.project-overlay-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.project-link-secondary {
+    background: rgba(15, 15, 22, 0.88);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(8px);
+}
+
+.project-link-secondary:hover {
+    background: #ffffff;
+    color: #050508;
 }
 
 .project-card:hover .project-link,

@@ -129,12 +129,29 @@ const Projects = () => {
                             <div className="project-image-wrapper">
                                 <ProjectPreview project={project} />
                                 <div className="project-overlay">
-                                    <span className="project-link">
-                                        Explore Case Study
-                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                                            <path d="M7 17L17 7M17 7H7M17 7V17" />
-                                        </svg>
-                                    </span>
+                                    <div className="project-overlay-actions">
+                                        {project.url && (
+                                            <a
+                                                href={project.url}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="project-link project-link-secondary"
+                                                onClick={(e) => e.stopPropagation()}
+                                            >
+                                                Live Site
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                                                    <path d="M7 17L17 7M17 7H7M17 7V17" />
+                                                </svg>
+                                            </a>
+                                        )}
+                                        <span className="project-link">
+                                            Case Study
+                                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                                                <circle cx="11" cy="11" r="8" />
+                                                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                                            </svg>
+                                        </span>
+                                    </div>
                                 </div>
                             </div>
 
