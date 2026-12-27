@@ -12,23 +12,23 @@ const Testimonials = () => {
     const testimonials = [
         {
             id: 1,
-            name: 'Rahul Sharma',
-            role: 'CEO, TechStart India',
-            content: 'Ignius Studios transformed our vision into a stunning website. Their attention to detail and creative approach exceeded our expectations. Highly recommended!',
+            name: 'Dining & QSR Partner',
+            role: 'Multi-Outlet Restaurant, Patna',
+            content: 'Moving our menu and table ordering onto our own web app with tabletop QR reviews eliminated aggregator friction and doubled direct customer engagement.',
             rating: 5
         },
         {
             id: 2,
-            name: 'Priya Patel',
-            role: 'Founder, StyleHub',
-            content: 'Working with Ignius was a game-changer for our brand. They delivered a beautiful e-commerce platform that increased our conversions by 40%.',
+            name: 'Fitness Studio Founder',
+            role: 'Health & Wellness Platform',
+            content: 'The geo-verified QR check-in and 30-day streak rewards system made member attendance effortless to track without buying expensive hardware.',
             rating: 5
         },
         {
             id: 3,
-            name: 'Amit Kumar',
-            role: 'Director, BuildRight Construction',
-            content: 'Professional, responsive, and incredibly talented. They understood our requirements perfectly and delivered ahead of schedule.',
+            name: 'Boutique & Retail Owner',
+            role: 'Lifestyle Brand',
+            content: 'Our custom NFC + QR cards look premium at the counter and helped turn everyday shoppers into verified Google reviews within seconds.',
             rating: 5
         }
     ]

@@ -62,20 +62,20 @@ const Hero = () => {
             <div className="container">
                 <div className="hero-content">
                     <div className="hero-tagline">
-                        <span>Web Design Agency</span>
+                        <span>Full-Stack Digital Studio</span>
                     </div>
 
                     <h1 ref={titleRef} className="hero-title">
                         We Build Digital
                         <br />
-                        <span className="highlight">Experiences</span>
+                        <span className="highlight">Products</span>
                         <br />
-                        That Matter.
+                        That Perform.
                     </h1>
 
                     <p ref={subtitleRef} className="hero-subtitle">
-                        A creative studio specializing in web design, development, and digital
-                        solutions that help brands stand out and drive results.
+                        Custom restaurant ordering platforms, smart QR &amp; NFC review ecosystems,
+                        geo-verified PWAs, and scalable web apps engineered for real-world growth.
                     </p>
 
                     <div ref={ctaRef} className="hero-cta">
@@ -83,28 +83,28 @@ const Hero = () => {
                             onClick={() => scrollToSection('projects')}
                             className="btn btn-primary"
                         >
-                            View Our Work
+                            Explore Our Work
                         </button>
                         <button
                             onClick={() => scrollToSection('contact')}
                             className="btn btn-secondary"
                         >
-                            Get in Touch
+                            Start a Project
                         </button>
                     </div>
 
                     <div ref={statsRef} className="hero-stats">
                         <div className="stat-item">
                             <div className="stat-number">15+</div>
-                            <div className="stat-label">Projects</div>
+                            <div className="stat-label">Shipped Launches</div>
                         </div>
                         <div className="stat-item">
                             <div className="stat-number">100%</div>
-                            <div className="stat-label">Satisfaction</div>
+                            <div className="stat-label">Custom Engineered</div>
                         </div>
                         <div className="stat-item">
-                            <div className="stat-number">10+</div>
-                            <div className="stat-label">Clients</div>
+                            <div className="stat-number">Web · APK</div>
+                            <div className="stat-label">PWA &amp; Native Ready</div>
                         </div>
                     </div>
                 </div>

@@ -1,0 +1,799 @@
+/* ===================================
+   PROJECT PREVIEW - BESPOKE UI STAGE
+   =================================== */
+.project-preview {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    background: var(--pv-surface, #111115);
+    user-select: none;
+}
+
+.pv-stage {
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background:
+        radial-gradient(circle at 15% 15%, color-mix(in srgb, var(--pv-accent) 22%, transparent), transparent 55%),
+        radial-gradient(circle at 85% 85%, color-mix(in srgb, var(--pv-secondary) 18%, transparent), transparent 55%),
+        var(--pv-surface);
+}
+
+.project-preview--enlarged .pv-stage {
+    padding: 28px;
+}
+
+.pv-bg-photo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.42;
+    transform: scale(1.04);
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease;
+}
+
+.pv-bg-photo.pv-bg-dim {
+    opacity: 0.22;
+}
+
+.project-card:hover .pv-bg-photo {
+    transform: scale(1.1);
+}
+
+.pv-bg-scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(10, 10, 12, 0.86) 0%, rgba(18, 15, 10, 0.65) 100%);
+}
+
+.pv-scrim-emerald {
+    background: linear-gradient(135deg, rgba(6, 20, 12, 0.9) 0%, rgba(11, 25, 17, 0.72) 100%);
+}
+
+/* Browser Frame */
+.pv-browser-frame {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 520px;
+    background: rgba(14, 14, 18, 0.88);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    box-shadow: 0 22px 50px rgba(0, 0, 0, 0.45);
+    overflow: hidden;
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.project-card:hover .pv-browser-frame {
+    transform: translateY(-4px);
+}
+
+.pv-chrome {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.pv-dots {
+    display: inline-flex;
+    gap: 5px;
+    flex-shrink: 0;
+}
+
+.pv-dots i {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.24);
+    display: block;
+}
+
+.pv-dots i:first-child {
+    background: #ef4444;
+    opacity: 0.75;
+}
+
+.pv-dots i:nth-child(2) {
+    background: #f59e0b;
+    opacity: 0.75;
+}
+
+.pv-dots i:last-child {
+    background: #22c55e;
+    opacity: 0.75;
+}
+
+.pv-url {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    color: rgba(255, 255, 255, 0.62);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.pv-live-pill {
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: rgba(212, 162, 52, 0.16);
+    color: #facc15;
+    border: 1px solid rgba(212, 162, 52, 0.35);
+    flex-shrink: 0;
+}
+
+.pv-live-pill.emerald {
+    background: rgba(34, 197, 94, 0.15);
+    color: #4ade80;
+    border-color: rgba(34, 197, 94, 0.35);
+}
+
+.pv-live-pill.amber {
+    background: rgba(245, 158, 11, 0.16);
+    color: #fbbf24;
+    border-color: rgba(245, 158, 11, 0.35);
+}
+
+.pv-live-pill.cyan {
+    background: rgba(0, 240, 255, 0.14);
+    color: #00f0ff;
+    border-color: rgba(0, 240, 255, 0.35);
+}
+
+.pv-live-pill.sky {
+    background: rgba(56, 189, 248, 0.14);
+    color: #38bdf8;
+    border-color: rgba(56, 189, 248, 0.35);
+}
+
+.pv-live-pill.teal {
+    background: rgba(20, 184, 166, 0.16);
+    color: #2dd4bf;
+    border-color: rgba(20, 184, 166, 0.35);
+}
+
+.pv-live-pill.red {
+    background: rgba(239, 68, 68, 0.16);
+    color: #f87171;
+    border-color: rgba(239, 68, 68, 0.35);
+}
+
+/* Shared mini elements */
+.pv-brand-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pv-brand-logo {
+    width: 38px;
+    height: 38px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    flex-shrink: 0;
+}
+
+.pv-brand-logo.round-white {
+    background: #fff;
+    padding: 3px;
+    object-fit: contain;
+}
+
+.pv-mini-kicker {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--pv-accent);
+    font-weight: 700;
+}
+
+.pv-mini-kicker.emerald {
+    color: #4ade80;
+}
+
+.pv-mini-kicker.sky {
+    color: #38bdf8;
+}
+
+.pv-mini-title {
+    font-family: var(--font-display);
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.2;
+}
+
+.pv-mini-sub {
+    font-size: 0.74rem;
+    color: rgba(255, 255, 255, 0.64);
+    margin-top: 2px;
+}
+
+.pv-chip-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+.pv-chip {
+    font-size: 0.66rem;
+    padding: 4px 9px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.78);
+}
+
+.pv-chip.active {
+    background: color-mix(in srgb, var(--pv-accent) 22%, transparent);
+    border-color: color-mix(in srgb, var(--pv-accent) 55%, transparent);
+    color: #fff;
+    font-weight: 600;
+}
+
+/* PM Zaika */
+.pv-zaika-body {
+    display: grid;
+    grid-template-columns: 1fr 96px;
+    gap: 14px;
+    padding: 16px;
+    align-items: center;
+}
+
+.pv-order-mini {
+    margin-top: 12px;
+    padding: 9px 11px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(212, 162, 52, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 0.72rem;
+    color: #f8fafc;
+}
+
+.pv-order-mini strong {
+    color: #facc15;
+    white-space: nowrap;
+}
+
+.pv-phone-peek {
+    background: linear-gradient(180deg, #1d1810, #0d0c0a);
+    border: 1px solid rgba(212, 162, 52, 0.35);
+    border-radius: 14px;
+    padding: 10px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+}
+
+.pv-phone-notch {
+    width: 28px;
+    height: 3px;
+    border-radius: 2px;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.pv-qr-badge {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: rgba(212, 162, 52, 0.16);
+    border: 1px dashed rgba(212, 162, 52, 0.6);
+    color: #facc15;
+    font-size: 0.68rem;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pv-phone-line {
+    height: 5px;
+    border-radius: 3px;
+    background: rgba(255, 255, 255, 0.14);
+}
+
+.pv-phone-line.w70 {
+    width: 72%;
+}
+
+.pv-phone-line.w50 {
+    width: 52%;
+}
+
+.pv-phone-cta {
+    width: 100%;
+    text-align: center;
+    font-size: 0.62rem;
+    font-weight: 700;
+    padding: 5px 4px;
+    border-radius: 6px;
+    background: #d4a234;
+    color: #0a0a0a;
+}
+
+/* Biryani Badshah */
+.pv-badshah-grid {
+    padding: 16px;
+    display: grid;
+    gap: 12px;
+}
+
+.pv-metric-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.pv-metric {
+    padding: 8px 10px;
+    border-radius: 9px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+.pv-metric span {
+    display: block;
+    font-size: 0.62rem;
+    color: rgba(255, 255, 255, 0.55);
+    text-transform: uppercase;
+}
+
+.pv-metric strong {
+    font-size: 0.74rem;
+    color: #ecfdf5;
+}
+
+.pv-android-toast {
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, rgba(26, 98, 52, 0.45), rgba(15, 61, 31, 0.65));
+    border: 1px solid rgba(74, 222, 128, 0.3);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.pv-android-tag {
+    font-size: 0.58rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: #86efac;
+}
+
+.pv-android-toast strong {
+    font-size: 0.8rem;
+    color: #fff;
+}
+
+.pv-android-toast small {
+    font-size: 0.68rem;
+    color: rgba(255, 255, 255, 0.72);
+}
+
+/* Biryani Station */
+.pv-ember-glow {
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(249, 115, 22, 0.32), transparent 70%);
+    top: -40px;
+    right: -30px;
+}
+
+.pv-station-body {
+    padding: 16px;
+}
+
+.pv-station-badge {
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: #fb923c;
+}
+
+.pv-station-heading {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #fff;
+    margin-top: 2px;
+}
+
+.pv-menu-rows {
+    margin-top: 12px;
+    display: grid;
+    gap: 8px;
+}
+
+.pv-menu-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 9px 11px;
+    border-radius: 9px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(249, 115, 22, 0.22);
+    font-size: 0.74rem;
+    color: #f8fafc;
+}
+
+.pv-price-pill {
+    font-size: 0.66rem;
+    font-weight: 700;
+    color: #fbbf24;
+    background: rgba(251, 191, 36, 0.12);
+    padding: 3px 8px;
+    border-radius: 999px;
+}
+
+/* Biryani Charminar */
+.pv-rp-layout {
+    padding: 16px;
+    display: grid;
+    grid-template-columns: 78px 1fr;
+    gap: 12px;
+    align-items: center;
+}
+
+.pv-qr-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 8px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.95);
+    color: #09090b;
+}
+
+.pv-qr-box small {
+    font-size: 0.56rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.pv-qr-matrix {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3px;
+    width: 44px;
+    height: 44px;
+}
+
+.pv-qr-matrix span {
+    background: #111;
+    border-radius: 1.5px;
+}
+
+.pv-qr-matrix span.off {
+    background: transparent;
+}
+
+.pv-review-draft {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.pv-stars {
+    color: #fbbf24;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+}
+
+.pv-draft-text {
+    font-size: 0.72rem;
+    line-height: 1.45;
+    color: rgba(255, 255, 255, 0.82);
+}
+
+.pv-handoff-btn {
+    align-self: flex-start;
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: #f59e0b;
+    color: #09090b;
+}
+
+/* Lady's Era NFC Card */
+.pv-ladys-era {
+    background:
+        radial-gradient(circle at 20% 20%, rgba(236, 72, 153, 0.28), transparent 55%),
+        radial-gradient(circle at 85% 80%, rgba(192, 132, 252, 0.24), transparent 55%),
+        #160b14;
+}
+
+.pv-rose-orb {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(236, 72, 153, 0.25), transparent 70%);
+    filter: blur(20px);
+}
+
+.pv-nfc-card-mockup {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 340px;
+    padding: 20px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, rgba(38, 18, 34, 0.94), rgba(18, 10, 18, 0.96));
+    border: 1px solid rgba(236, 72, 153, 0.42);
+    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.project-card:hover .pv-nfc-card-mockup {
+    transform: translateY(-4px) rotate(-0.6deg);
+}
+
+.pv-nfc-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+
+.pv-nfc-wave {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    color: #f9a8d4;
+    font-weight: 700;
+}
+
+.pv-era-pill {
+    font-size: 0.58rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: rgba(236, 72, 153, 0.2);
+    color: #fbcfe8;
+}
+
+.pv-era-brand {
+    font-family: var(--font-display);
+    font-size: 1.45rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #fbcfe8 0%, #f472b6 55%, #c084fc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.pv-era-sub {
+    font-size: 0.76rem;
+    color: rgba(255, 255, 255, 0.7);
+    margin-top: 2px;
+}
+
+.pv-era-footer {
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.66rem;
+    color: #f9a8d4;
+    font-weight: 600;
+}
+
+/* Fit Fiber Gym */
+.pv-gym-body {
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.pv-streak-ring {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    padding: 4px;
+    background: conic-gradient(#00f0ff 0deg 290deg, rgba(255, 255, 255, 0.1) 290deg 360deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.pv-streak-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: #0b131d;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.pv-streak-inner strong {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    color: #fff;
+    line-height: 1;
+}
+
+.pv-streak-inner span {
+    font-size: 0.52rem;
+    letter-spacing: 0.1em;
+    color: #00f0ff;
+    margin-top: 2px;
+}
+
+.pv-gym-stats {
+    display: grid;
+    gap: 6px;
+    flex: 1;
+}
+
+.pv-gym-pill {
+    font-size: 0.68rem;
+    padding: 5px 9px;
+    border-radius: 7px;
+    background: rgba(255, 255, 255, 0.05);
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.pv-gym-pill.ok {
+    color: #34d399;
+    background: rgba(16, 185, 129, 0.12);
+    border: 1px solid rgba(16, 185, 129, 0.25);
+    font-weight: 600;
+}
+
+.pv-gym-pill.dim {
+    color: rgba(255, 255, 255, 0.58);
+}
+
+/* Motu Seth */
+.pv-motu-body {
+    padding: 16px;
+}
+
+.pv-motu-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.pv-rate-badge {
+    font-size: 0.78rem;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(251, 191, 36, 0.16);
+    color: #fbbf24;
+}
+
+.pv-bars {
+    height: 62px;
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.pv-bar {
+    flex: 1;
+    border-radius: 5px 5px 2px 2px;
+    background: rgba(56, 189, 248, 0.3);
+}
+
+.pv-bar.active {
+    background: linear-gradient(180deg, #38bdf8, #fbbf24);
+}
+
+/* Invoice Manager */
+.pv-invoice-body {
+    padding: 14px 16px;
+    display: grid;
+    gap: 7px;
+}
+
+.pv-inv-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(20, 184, 166, 0.18);
+    font-size: 0.72rem;
+    color: #e2e8f0;
+}
+
+.pv-inv-row strong {
+    font-size: 0.62rem;
+    padding: 2px 8px;
+    border-radius: 999px;
+    letter-spacing: 0.06em;
+}
+
+.pv-inv-row strong.paid {
+    background: rgba(20, 184, 166, 0.18);
+    color: #2dd4bf;
+}
+
+.pv-inv-row strong.pdf {
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+}
+
+/* PFC & Maa Parvati */
+.pv-pfc-body {
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.pv-pfc-badge {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #ef4444, #f97316);
+    color: #fff;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.pv-pfc-badge.warm {
+    background: linear-gradient(135deg, #fb923c, #facc15);
+    color: #09090b;
+}
+
+@media (max-width: 768px) {
+    .pv-stage {
+        padding: 14px;
+    }
+
+    .pv-zaika-body {
+        grid-template-columns: 1fr;
+    }
+
+    .pv-phone-peek {
+        display: none;
+    }
+}

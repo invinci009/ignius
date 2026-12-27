@@ -13,23 +13,23 @@ const About = () => {
     const services = [
         {
             number: '01',
-            title: 'UI/UX Design',
-            description: 'Creating intuitive and beautiful user experiences that delight and engage your audience.'
+            title: 'Ordering & E-Commerce',
+            description: 'Zero-commission restaurant and retail storefronts with live menus, cart flows, and instant kitchen alerts.'
         },
         {
             number: '02',
-            title: 'Web Development',
-            description: 'Building fast, scalable, and responsive websites with modern technologies.'
+            title: 'Smart QR & NFC Suites',
+            description: 'ReviewPulse AI review drafting, tabletop QR campaigns, and custom NFC tap cards that grow verified trust.'
         },
         {
             number: '03',
-            title: 'Mobile Apps',
-            description: 'Developing native and cross-platform mobile applications for iOS and Android.'
+            title: 'Full-Stack Web & PWAs',
+            description: 'Fast, offline-capable Next.js, React, Firebase, and Supabase applications built for reliability.'
         },
         {
             number: '04',
-            title: 'Brand Identity',
-            description: 'Crafting unique brand identities that stand out and resonate with your market.'
+            title: 'Android & Ops Systems',
+            description: 'Capacitor Android companion apps, geo-verified attendance engines, and automated PDF billing portals.'
         }
     ]
 
@@ -91,16 +91,16 @@ const About = () => {
                         </p>
                         <div className="about-stats-inline">
                             <div className="stat-inline">
-                                <span className="stat-number-inline">1+</span>
-                                <span className="stat-label-inline">Years</span>
-                            </div>
-                            <div className="stat-inline">
                                 <span className="stat-number-inline">15+</span>
-                                <span className="stat-label-inline">Projects</span>
+                                <span className="stat-label-inline">Launches</span>
                             </div>
                             <div className="stat-inline">
                                 <span className="stat-number-inline">10+</span>
-                                <span className="stat-label-inline">Clients</span>
+                                <span className="stat-label-inline">Featured Systems</span>
+                            </div>
+                            <div className="stat-inline">
+                                <span className="stat-number-inline">100%</span>
+                                <span className="stat-label-inline">Custom Built</span>
                             </div>
                         </div>
                     </div>

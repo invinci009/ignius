@@ -13,12 +13,12 @@ const PageLoader = ({ onComplete }) => {
                     setTimeout(() => {
                         setVisible(false)
                         onComplete?.()
-                    }, 500)
+                    }, 180)
                     return 100
                 }
-                return prev + Math.random() * 15 + 5
+                return prev + 35
             })
-        }, 100)
+        }, 45)
 
         return () => clearInterval(interval)
     }, [onComplete])

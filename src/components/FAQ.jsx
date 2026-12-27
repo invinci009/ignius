@@ -25,7 +25,7 @@ const FAQ = () => {
         },
         {
             question: 'What technologies do you use?',
-            answer: 'We specialize in modern technologies including React, Next.js, Node.js, and various CMS platforms. We choose the best tech stack based on your project requirements and business goals.'
+            answer: 'We specialize in Next.js, React, TypeScript, Firebase, Supabase, MongoDB, Node.js, Tailwind CSS, GSAP, and Capacitor for Android companion apps — choosing the exact stack each product needs.'
         },
         {
             question: 'Can you redesign my existing website?',

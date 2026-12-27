@@ -50,15 +50,7 @@
     }
 }
 
-/* Hide default cursor when custom cursor is active */
-@media (hover: hover) {
-    body {
-        cursor: none;
-    }
-
-    a,
-    button,
-    [role="button"] {
-        cursor: none;
-    }
+/* Subtle trailing cursor ring; keep native OS cursor accessible */
+.custom-cursor {
+    z-index: 99999;
 }
