@@ -1,7 +1,6 @@
 export const PROJECT_CATEGORIES = [
     { id: 'all', label: 'All Projects' },
     { id: 'food-ordering', label: 'Food & Ordering' },
-    { id: 'qr-nfc', label: 'QR & NFC Suites' },
     { id: 'saas-apps', label: 'SaaS & Web Apps' },
     { id: 'lifestyle-retail', label: 'Lifestyle & Retail' }
 ]
@@ -91,7 +90,7 @@ export const PROJECTS = [
         location: 'Phulwari Sharif, Patna',
         year: '2026',
         featured: false,
-        span: 4,
+        span: 6,
         url: 'https://biriyanistation.in/',
         urlLabel: 'Visit biriyanistation.in',
         theme: {
@@ -117,37 +116,6 @@ export const PROJECTS = [
         previewType: 'biryani-station'
     },
     {
-        id: 'biryani-charminar',
-        title: 'Biryani Charminar',
-        subtitle: 'Smart QR & AI Review Intelligence',
-        category: 'qr-nfc',
-        categoryLabel: 'QR & NFC Suites',
-        location: 'Patna, Bihar',
-        year: '2026',
-        featured: false,
-        span: 4,
-        theme: {
-            accent: '#f59e0b',
-            secondary: '#fb7185',
-            surface: '#16110a'
-        },
-        description:
-            'Dedicated ReviewPulse QR feedback and AI-assisted Google review platform enabling diners to share 30-second feedback while automatically routing private service recovery.',
-        challenge:
-            'Happy guests rarely leave Google reviews on their own, while dissatisfied guests often skip talking to staff before posting publicly.',
-        solution:
-            'Deployed a single-tenant PWA with printable tabletop QR campaigns, AI review draft generation, one-tap Google handoff, and private feedback capture for management.',
-        highlights: [
-            '30-second mobile QR flow with AI-assisted authentic review drafting',
-            'Smart sentiment routing: 5-star Google handoff vs. private feedback',
-            'Printable tabletop QR stands, bill inserts & campaign tracking',
-            'Offline-resilient PWA + CSV customer portal export'
-        ],
-        deliverables: ['ReviewPulse PWA', 'AI Review Drafter', 'QR Campaigns', 'Analytics Dashboard'],
-        tags: ['Next.js 16', 'Supabase', 'AI Drafting', 'PWA', 'QR Engine'],
-        previewType: 'charminar'
-    },
-    {
         id: 'ladys-era',
         title: "Lady's Era",
         subtitle: 'NFC + Smart QR Brand & Review Experience',
@@ -156,7 +124,7 @@ export const PROJECTS = [
         location: 'Boutique & Lifestyle',
         year: '2026',
         featured: false,
-        span: 4,
+        span: 6,
         theme: {
             accent: '#ec4899',
             secondary: '#c084fc',
@@ -187,7 +155,7 @@ export const PROJECTS = [
         location: 'Phulwari Sharif, Patna',
         year: '2026',
         featured: false,
-        span: 4,
+        span: 6,
         theme: {
             accent: '#00f0ff',
             secondary: '#10b981',
@@ -210,37 +178,6 @@ export const PROJECTS = [
         previewType: 'gym'
     },
     {
-        id: 'motu-seth',
-        title: 'Motu Seth (Three Star)',
-        subtitle: 'Multi-Campaign QR Feedback & CRM Portal',
-        category: 'qr-nfc',
-        categoryLabel: 'QR & NFC Suites',
-        location: 'Hospitality',
-        year: '2026',
-        featured: false,
-        span: 4,
-        theme: {
-            accent: '#fbbf24',
-            secondary: '#38bdf8',
-            surface: '#0f131d'
-        },
-        description:
-            'Smart QR customer feedback, interactive dining quiz, and Upstash rate-limited CRM portal built for Motu Seth Restaurant with offline PWA resilience.',
-        challenge:
-            'Capturing structured dine-in insights across multiple tables and campaigns while keeping API endpoints fast and protected against spam.',
-        solution:
-            'Delivered a Next.js + Supabase + Upstash Redis ReviewPulse platform with custom campaign slugs, AI review drafting, and downloadable customer CRM reports.',
-        highlights: [
-            'Dynamic campaign slugs (/r/[slug]) for tables, bills & takeaway bags',
-            'AI-assisted review drafting + private owner escalation',
-            'Upstash Redis rate-limiting & Supabase row-level security',
-            'Installable PWA with offline fallback indicator'
-        ],
-        deliverables: ['QR Feedback App', 'Campaign Analytics', 'Rate-Limited API', 'CRM Export'],
-        tags: ['Next.js 16', 'Supabase', 'Upstash Redis', 'shadcn/ui', 'PWA'],
-        previewType: 'motu'
-    },
-    {
         id: 'invoice-manager',
         title: 'Invoice Manager',
         subtitle: 'Billing, Receivables & Analytics Dashboard',
@@ -249,7 +186,7 @@ export const PROJECTS = [
         location: 'Business Operations',
         year: '2026',
         featured: false,
-        span: 4,
+        span: 6,
         theme: {
             accent: '#14b8a6',
             secondary: '#2dd4bf',
@@ -271,68 +208,6 @@ export const PROJECTS = [
         tags: ['Node.js 22', 'Express', 'SQLite', 'PDFKit', 'JWT Auth'],
         desktopShot: '/assets/projects/invoice-dashboard.png',
         previewType: 'invoice'
-    },
-    {
-        id: 'pfc-patna',
-        title: 'PFC — Patna Fried Chicken',
-        subtitle: 'In-Restaurant Ordering & NFC/QR Review System',
-        category: 'food-ordering',
-        categoryLabel: 'Food & Ordering',
-        location: 'Patna, Bihar',
-        year: '2026',
-        featured: false,
-        span: 6,
-        theme: {
-            accent: '#ef4444',
-            secondary: '#f59e0b',
-            surface: '#1a0b0b'
-        },
-        description:
-            'In-restaurant digital ordering flow paired with NFC + Google Review QR cards designed to speed up counter queues and boost local search visibility for Patna Fried Chicken.',
-        challenge:
-            'Busy quick-service diners needed fast self-ordering at tables alongside an effortless way to grow verified Google Maps reviews.',
-        solution:
-            'Delivered an in-restaurant ordering interface combined with custom NFC + QR tabletop cards for frictionless ordering and post-meal feedback.',
-        highlights: [
-            'Quick-service digital menu & in-restaurant table ordering flow',
-            'NFC + QR tabletop review cards at counter & dining tables',
-            'Combo & crispy meal visual categorization for higher ticket size',
-            'On-site deployment & staff workflow onboarding'
-        ],
-        deliverables: ['In-Restaurant Ordering', 'NFC + QR Cards', 'On-Site Setup', 'Menu UI'],
-        tags: ['React', 'Ordering System', 'NFC + QR', 'QSR UI'],
-        previewType: 'pfc'
-    },
-    {
-        id: 'maa-parvati',
-        title: 'Maa Parvati Restaurant',
-        subtitle: 'Restaurant Ordering & Smart Review Card Suite',
-        category: 'qr-nfc',
-        categoryLabel: 'QR & NFC Suites',
-        location: 'Patna, Bihar',
-        year: '2026',
-        featured: false,
-        span: 6,
-        theme: {
-            accent: '#fb923c',
-            secondary: '#facc15',
-            surface: '#191109'
-        },
-        description:
-            'End-to-end restaurant ordering system and NFC + QR Google Review card deployment helping Maa Parvati Restaurant modernize dine-in operations and customer retention.',
-        challenge:
-            'Transitioning a traditional family restaurant from paper menus and manual billing to a unified digital ordering and reputation system.',
-        solution:
-            'Implemented a tailored in-restaurant ordering setup and NFC + QR review card touchpoints for smooth guest ordering and consistent 5-star review growth.',
-        highlights: [
-            'Streamlined digital menu & in-restaurant order management',
-            'NFC + QR review cards integrated into dining tables',
-            'Clean bilingual-friendly category navigation for families',
-            'Full on-site configuration and staff training'
-        ],
-        deliverables: ['Ordering System', 'NFC + QR Cards', 'On-Site Integration', 'Staff Onboarding'],
-        tags: ['Ordering System', 'NFC + QR', 'Hospitality', 'Web App'],
-        previewType: 'maa-parvati'
     }
 ]
 

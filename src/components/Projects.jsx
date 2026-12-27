@@ -72,9 +72,10 @@ const Projects = () => {
 
     const getSpanClass = (project) => {
         if (activeCategory !== 'all') {
+            if (filteredProjects.length === 1) return 'span-12'
             return filteredProjects.length <= 2 ? 'span-6' : 'span-4'
         }
-        return `span-${project.span || 4}`
+        return `span-${project.span || 6}`
     }
 
     return (

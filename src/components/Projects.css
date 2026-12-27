@@ -132,6 +132,12 @@
     grid-column: span 4;
 }
 
+.project-card.span-12 {
+    grid-column: span 12;
+    max-width: 760px;
+    width: 100%;
+}
+
 .project-card:hover,
 .project-card:focus-visible {
     border-color: var(--accent-primary);
