@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import { ARCHIVE_PROJECTS, PROJECT_CATEGORIES, PROJECTS } from '../data/projects'
+import { PROJECT_CATEGORIES, PROJECTS } from '../data/projects'
 import ProjectPreview from './ProjectPreview'
 import ProjectModal from './ProjectModal'
 import './Projects.css'
@@ -73,7 +73,8 @@ const Projects = () => {
     const getSpanClass = (project) => {
         if (activeCategory !== 'all') {
             if (filteredProjects.length === 1) return 'span-12'
-            return filteredProjects.length <= 2 ? 'span-6' : 'span-4'
+            if (filteredProjects.length === 3) return 'span-4'
+            return 'span-6'
         }
         return `span-${project.span || 6}`
     }
@@ -175,33 +176,6 @@ const Projects = () => {
                             </div>
                         </article>
                     ))}
-                </div>
-
-                {/* Earlier Client Launches Archive */}
-                <div className="archive-strip">
-                    <div className="archive-strip-header">
-                        <span className="archive-kicker">Earlier Agency Launches</span>
-                        <p>Live web experiences delivered across corporate, travel, education &amp; hospitality</p>
-                    </div>
-                    <div className="archive-grid">
-                        {ARCHIVE_PROJECTS.map((item) => (
-                            <a
-                                key={item.title}
-                                href={item.url}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="archive-chip"
-                            >
-                                <div className="archive-chip-text">
-                                    <strong>{item.title}</strong>
-                                    <span>{item.category}</span>
-                                </div>
-                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                                    <path d="M7 17L17 7M17 7H7M17 7V17" />
-                                </svg>
-                            </a>
-                        ))}
-                    </div>
                 </div>
             </div>
 

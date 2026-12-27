@@ -2,6 +2,7 @@ export const PROJECT_CATEGORIES = [
     { id: 'all', label: 'All Projects' },
     { id: 'food-ordering', label: 'Food & Ordering' },
     { id: 'saas-apps', label: 'SaaS & Web Apps' },
+    { id: 'websites-hospitality', label: 'Corporate & Hospitality' },
     { id: 'lifestyle-retail', label: 'Lifestyle & Retail' }
 ]
 
@@ -90,7 +91,7 @@ export const PROJECTS = [
         location: 'Phulwari Sharif, Patna',
         year: '2026',
         featured: false,
-        span: 6,
+        span: 4,
         url: 'https://biriyanistation.in/',
         urlLabel: 'Visit biriyanistation.in',
         theme: {
@@ -124,7 +125,7 @@ export const PROJECTS = [
         location: 'Boutique & Lifestyle',
         year: '2026',
         featured: false,
-        span: 6,
+        span: 4,
         theme: {
             accent: '#ec4899',
             secondary: '#c084fc',
@@ -155,7 +156,7 @@ export const PROJECTS = [
         location: 'Phulwari Sharif, Patna',
         year: '2026',
         featured: false,
-        span: 6,
+        span: 4,
         theme: {
             accent: '#00f0ff',
             secondary: '#10b981',
@@ -208,38 +209,180 @@ export const PROJECTS = [
         tags: ['Node.js 22', 'Express', 'SQLite', 'PDFKit', 'JWT Auth'],
         desktopShot: '/assets/projects/invoice-dashboard.png',
         previewType: 'invoice'
-    }
-]
-
-export const ARCHIVE_PROJECTS = [
+    },
     {
+        id: 'smart-construction-developers',
         title: 'Smart Construction Developers',
-        category: 'Corporate Website',
-        tags: ['React', 'Corporate'],
-        url: 'https://scd.net.in/'
+        subtitle: 'Corporate Construction Showcase & Inquiry Portal',
+        category: 'websites-hospitality',
+        categoryLabel: 'Corporate Website',
+        location: 'India',
+        year: '2025',
+        featured: false,
+        span: 6,
+        url: 'https://scd.net.in/',
+        urlLabel: 'Visit scd.net.in',
+        theme: {
+            accent: '#f97316',
+            secondary: '#fb923c',
+            surface: '#16110d'
+        },
+        description:
+            'Professional construction company website ("Performance Excellence Since 2018") with project showcase, engineering services breakdown, and direct client inquiry integration.',
+        challenge:
+            'Establish authoritative corporate credibility online for a multi-year construction firm and turn site visitors into direct project leads.',
+        solution:
+            'Built a responsive React showcase highlighting completed developments, service capabilities, and seamless contact conversion on a custom `.net.in` domain.',
+        highlights: [
+            'Live production corporate site at scd.net.in',
+            'Hero authority banner showcasing performance excellence since 2018',
+            'Dedicated project portfolio, service sections & quote inquiry flow',
+            'Responsive desktop & mobile layout optimized for fast loading'
+        ],
+        deliverables: ['Corporate Website', 'Services Showcase', 'Lead Capture', 'Custom Domain Launch'],
+        tags: ['React', 'Corporate', 'Construction', 'Responsive UI'],
+        desktopShot: '/assets/scd_screenshot.png',
+        domainLabel: 'scd.net.in',
+        previewType: 'browser-shot'
     },
     {
+        id: 'suvidha-travels',
         title: 'Suvidha Travels',
-        category: 'Travel & Booking',
-        tags: ['Next.js', 'Tourism'],
-        url: 'https://suvidhatravels.vercel.app/'
+        subtitle: 'Tour Packages, Booking & Destination Guides',
+        category: 'websites-hospitality',
+        categoryLabel: 'Travel & Tourism',
+        location: 'India',
+        year: '2025',
+        featured: false,
+        span: 6,
+        url: 'https://suvidhatravels.vercel.app/',
+        urlLabel: 'Visit Suvidha Travels',
+        theme: {
+            accent: '#0ea5e9',
+            secondary: '#38bdf8',
+            surface: '#0b151e'
+        },
+        description:
+            'Modern travel agency web platform featuring curated tour packages, custom booking workflows, and visual destination guides across India.',
+        challenge:
+            'Give travelers an inspiring, trustworthy digital storefront to explore itineraries and book trips effortlessly on any device.',
+        solution:
+            'Crafted a fast Next.js travel platform pairing full-bleed destination photography with clean package filtering and inquiry booking.',
+        highlights: [
+            'Curated tour packages & destination discovery guides',
+            'Streamlined trip inquiry & booking workflow',
+            'Atmospheric full-bleed travel hero & fast Next.js routing',
+            'Mobile-friendly navigation for travelers on the go'
+        ],
+        deliverables: ['Travel Web App', 'Package Catalog', 'Booking Inquiry Flow', 'SEO Setup'],
+        tags: ['Next.js', 'Travel', 'Booking', 'UI/UX'],
+        desktopShot: '/assets/suvidha_travels.png',
+        domainLabel: 'suvidhatravels.vercel.app',
+        previewType: 'browser-shot'
     },
     {
+        id: 'mia-patna',
         title: 'MIA Patna',
-        category: 'Educational Institution',
-        tags: ['React', 'CMS'],
-        url: 'https://miapatna.vercel.app/'
+        subtitle: 'Educational Institution Admissions & Academic Portal',
+        category: 'websites-hospitality',
+        categoryLabel: 'Educational Institution',
+        location: 'Patna, Bihar',
+        year: '2025',
+        featured: false,
+        span: 6,
+        url: 'https://miapatna.vercel.app/',
+        urlLabel: 'Visit MIA Patna',
+        theme: {
+            accent: '#eab308',
+            secondary: '#10b981',
+            surface: '#0c1614'
+        },
+        description:
+            'Comprehensive institutional website for MIA Patna featuring admissions workflows, paramedical academic programs, student metrics, and campus information.',
+        challenge:
+            'Prospective students and parents needed clear program details, accreditation trust signals, and easy online admission inquiries.',
+        solution:
+            'Designed a structured React institutional portal highlighting 2000+ students, program tracks, and quick admission actions.',
+        highlights: [
+            'Clean academic programs & admissions showcase',
+            'Key institutional trust stats & interactive program cards',
+            'Direct "Apply Now" & student inquiry integration',
+            'Fast, accessible responsive layout for students & families'
+        ],
+        deliverables: ['Institution Portal', 'Admissions Flow', 'Program Directory', 'CMS Structure'],
+        tags: ['React', 'Education', 'CMS', 'Admissions'],
+        desktopShot: '/assets/mia_patna.png',
+        domainLabel: 'miapatna.vercel.app',
+        previewType: 'browser-shot'
     },
     {
+        id: 'apna-swaad',
         title: 'Apna Swaad',
-        category: 'Restaurant & Ordering',
-        tags: ['React', 'Food'],
-        url: 'https://apnaswaad.vercel.app/'
+        subtitle: 'Restaurant Showcase, Menu & Online Ordering',
+        category: 'food-ordering',
+        categoryLabel: 'Restaurant & Food',
+        location: 'India',
+        year: '2025',
+        featured: false,
+        span: 6,
+        url: 'https://apnaswaad.vercel.app/',
+        urlLabel: 'Visit Apna Swaad',
+        theme: {
+            accent: '#f97316',
+            secondary: '#ef4444',
+            surface: '#19110d'
+        },
+        description:
+            'Warm, inviting restaurant & sweets storefront featuring curated dish cards, online ordering, and table reservation integration.',
+        challenge:
+            'Showcase traditional Indian sweets and restaurant dishes with appetizing visual cards and simple ordering CTAs.',
+        solution:
+            'Developed a clean, high-contrast React storefront with featured menu tiles, customer rating highlights, and instant order links.',
+        highlights: [
+            'Appetizing menu grid highlighting signature sweets & dishes',
+            'Online ordering & table reservation conversion flow',
+            'Social proof stats (25+ dishes, 1000+ happy customers, 4.9★)',
+            'Responsive e-commerce ready UI'
+        ],
+        deliverables: ['Restaurant Website', 'Menu Showcase', 'Online Ordering', 'Reservation Flow'],
+        tags: ['React', 'Restaurant', 'E-commerce', 'Food UI'],
+        desktopShot: '/assets/apna_swaad.png',
+        domainLabel: 'apnaswaad.vercel.app',
+        previewType: 'browser-shot'
     },
     {
+        id: 'banquet-lake',
         title: 'Banquet Lake',
-        category: 'Hospitality & Events',
-        tags: ['Next.js', 'Events'],
-        url: 'https://banquet-lake.vercel.app/'
+        subtitle: 'Luxury Wedding & Event Venue Showcase',
+        category: 'websites-hospitality',
+        categoryLabel: 'Hospitality & Events',
+        location: 'Patna, Bihar',
+        year: '2025',
+        featured: false,
+        span: 6,
+        url: 'https://banquet-lake.vercel.app/',
+        urlLabel: 'Visit Banquet Lake',
+        theme: {
+            accent: '#d4a234',
+            secondary: '#f59e0b',
+            surface: '#14110b'
+        },
+        description:
+            'Luxury banquet and wedding venue website ("Royal Grandeur Banquet Hall") featuring venue capacities, photo gallery, and event booking inquiries.',
+        challenge:
+            'Convey the grandeur of a premier wedding and event venue while making date availability checks effortless for families.',
+        solution:
+            'Built an opulent gold-and-obsidian Next.js showcase featuring venue metrics (50,000+ sq ft, 5000+ guests), gallery previews, and booking CTAs.',
+        highlights: [
+            'Luxury editorial typography & atmospheric venue hero',
+            'Venue scale & capacity highlights for weddings & corporate events',
+            'Gallery showcase and instant event booking inquiry flow',
+            'Optimized Next.js performance across desktop and mobile'
+        ],
+        deliverables: ['Hospitality Website', 'Event Gallery', 'Booking Flow', 'Brand Presentation'],
+        tags: ['Next.js', 'Hospitality', 'Events', 'Luxury UI'],
+        desktopShot: '/assets/banquet_lake.png',
+        domainLabel: 'banquet-lake.vercel.app',
+        previewType: 'browser-shot'
     }
 ]

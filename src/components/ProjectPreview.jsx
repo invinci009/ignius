@@ -179,6 +179,27 @@ const ProjectPreview = ({ project, enlarged = false }) => {
                     </div>
                 )
 
+            case 'browser-shot':
+                return (
+                    <div className="pv-stage pv-generic-shot">
+                        <div className="pv-browser-frame pv-shot-browser pv-invoice-shot-browser">
+                            <div className="pv-chrome">
+                                <span className="pv-dots"><i /><i /><i /></span>
+                                <span className="pv-url">{project.domainLabel || title}</span>
+                                <span className="pv-live-pill">LIVE</span>
+                            </div>
+                            <div className="pv-shot-frame">
+                                <img
+                                    src={desktopShot}
+                                    alt={title}
+                                    className="pv-real-shot pv-shot-top"
+                                    loading="lazy"
+                                />
+                            </div>
+                        </div>
+                    </div>
+                )
+
             default:
                 return null
         }
