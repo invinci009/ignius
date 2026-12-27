@@ -28,6 +28,11 @@ const PageLoader = ({ onComplete }) => {
     return (
         <div className={`page-loader ${progress >= 100 ? 'complete' : ''}`}>
             <div className="loader-content">
+                <img
+                    src="/logo-mark.png"
+                    alt="Ignius Studios"
+                    className="loader-logo-mark"
+                />
                 <div className="loader-logo">
                     IGNIUS <span>STUDIOS</span>
                 </div>

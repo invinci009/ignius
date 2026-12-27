@@ -80,9 +80,9 @@
 }
 
 .filter-pill.active {
-    background: var(--accent-primary);
-    border-color: var(--accent-primary);
-    color: #050508;
+    background: var(--accent-solid);
+    border-color: var(--accent-solid);
+    color: #ffffff;
 }
 
 [data-theme='light'] .filter-pill.active,
@@ -180,8 +180,8 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    background: var(--accent-primary);
-    color: #050508;
+    background: var(--accent-solid);
+    color: #ffffff;
     padding: 10px 18px;
     font-size: 0.8rem;
     font-weight: 700;
@@ -306,7 +306,7 @@
 
 .project-tag-more {
     color: var(--accent-primary);
-    border-color: rgba(0, 240, 255, 0.25);
+    border-color: rgba(249, 92, 78, 0.3);
 }
 
 /* Earlier Agency Launches Strip */

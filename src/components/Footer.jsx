@@ -15,7 +15,14 @@ const Footer = () => {
             <div className="container">
                 <div className="footer-content">
                     <div className="footer-brand">
-                        <h3>IGNIUS <span className="accent">STUDIOS</span></h3>
+                        <div className="footer-logo-lockup">
+                            <img
+                                src="/logo-mark.png"
+                                alt="Ignius Studios logo"
+                                className="footer-logo-mark"
+                            />
+                            <h3>IGNIUS <span className="accent">STUDIOS</span></h3>
+                        </div>
                         <p className="footer-tagline">
                             Crafting digital experiences that inspire and drive results.
                         </p>

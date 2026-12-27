@@ -8,9 +8,9 @@ const ProjectPreview = ({ project, enlarged = false }) => {
     const { previewType, theme, logo, photo, desktopShot, mobileShot, title } = project
 
     const styleVars = {
-        '--pv-accent': theme?.accent || '#00f0ff',
-        '--pv-secondary': theme?.secondary || '#7c3aed',
-        '--pv-surface': theme?.surface || '#111115'
+        '--pv-accent': theme?.accent || '#f95c4e',
+        '--pv-secondary': theme?.secondary || '#13768f',
+        '--pv-surface': theme?.surface || '#0c1419'
     }
 
     const renderArtboard = () => {

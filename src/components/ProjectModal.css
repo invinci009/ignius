@@ -48,9 +48,9 @@
 }
 
 .pm-close:hover {
-    background: var(--accent-primary);
-    color: #000;
-    border-color: var(--accent-primary);
+    background: var(--accent-solid);
+    color: #ffffff;
+    border-color: var(--accent-solid);
     transform: rotate(90deg);
 }
 
@@ -79,9 +79,9 @@
     letter-spacing: 0.14em;
     padding: 5px 12px;
     border-radius: var(--radius-full);
-    background: rgba(0, 240, 255, 0.12);
+    background: rgba(249, 92, 78, 0.14);
     color: var(--accent-primary);
-    border: 1px solid rgba(0, 240, 255, 0.28);
+    border: 1px solid rgba(249, 92, 78, 0.3);
 }
 
 .pm-meta-text {
@@ -180,8 +180,8 @@
     font-weight: 600;
     padding: 6px 12px;
     border-radius: var(--radius-full);
-    background: rgba(0, 240, 255, 0.1);
-    border: 1px solid rgba(0, 240, 255, 0.25);
+    background: rgba(19, 118, 143, 0.14);
+    border: 1px solid rgba(19, 118, 143, 0.32);
     color: var(--text-primary);
 }
 

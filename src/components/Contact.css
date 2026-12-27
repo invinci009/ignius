@@ -213,7 +213,7 @@
     outline: none;
     border-color: var(--accent-primary);
     background: var(--bg-primary);
-    box-shadow: 0 0 0 3px rgba(0, 240, 255, 0.1);
+    box-shadow: 0 0 0 3px rgba(249, 92, 78, 0.14);
 }
 
 .form-textarea {
@@ -259,8 +259,8 @@
 }
 
 .contact-form .btn-full:hover {
-    background: var(--accent-primary);
-    color: #000;
+    background: var(--accent-solid);
+    color: #ffffff;
     transform: translateY(-2px);
 }
 
@@ -337,8 +337,8 @@
 }
 
 .toast-success .toast-icon {
-    background: rgba(0, 240, 255, 0.15);
-    color: var(--accent-primary);
+    background: rgba(19, 118, 143, 0.2);
+    color: #2dd4bf;
 }
 
 .toast-error .toast-icon {

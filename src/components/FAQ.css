@@ -113,9 +113,9 @@
 }
 
 .faq-item.open .faq-icon {
-    background: var(--accent-primary);
-    border-color: var(--accent-primary);
-    color: #000;
+    background: var(--accent-solid);
+    border-color: var(--accent-solid);
+    color: #ffffff;
     transform: rotate(45deg);
 }
 

@@ -31,35 +31,36 @@ body {
    DARK MODE (DEFAULT)
    =================================== */
 :root {
-    /* Core Colors */
-    --bg-primary: #0a0a0a;
-    --bg-secondary: #111111;
-    --bg-tertiary: #1a1a1a;
-    --bg-elevated: #222222;
+    /* Core Colors - Deep Obsidian Teal */
+    --bg-primary: #070d10;
+    --bg-secondary: #0c1419;
+    --bg-tertiary: #121e24;
+    --bg-elevated: #17262e;
 
-    /* Accent - Electric Cyan/Teal */
-    --accent-primary: #00f0ff;
-    --accent-secondary: #7c3aed;
-    --accent-tertiary: #f472b6;
-    --accent-gradient: linear-gradient(135deg, #00f0ff 0%, #7c3aed 100%);
+    /* Accent - Ignius Flame Coral & Petrol Teal */
+    --accent-primary: #ff6b57;
+    --accent-solid: #e2493b;
+    --accent-secondary: #13768f;
+    --accent-tertiary: #fa8154;
+    --accent-gradient: linear-gradient(135deg, #fa8154 0%, #f95c4e 55%, #13768f 100%);
 
     /* Text Colors */
-    --text-primary: #ffffff;
-    --text-secondary: #a1a1aa;
-    --text-tertiary: #71717a;
-    --text-muted: #52525b;
+    --text-primary: #f5f9fc;
+    --text-secondary: #b4c2cb;
+    --text-tertiary: #8496a3;
+    --text-muted: #5a6c78;
 
     /* Borders & Surfaces */
-    --border-color: rgba(255, 255, 255, 0.08);
-    --border-hover: rgba(255, 255, 255, 0.15);
-    --surface-glass: rgba(255, 255, 255, 0.03);
-    --surface-hover: rgba(255, 255, 255, 0.06);
+    --border-color: rgba(235, 248, 255, 0.09);
+    --border-hover: rgba(255, 107, 87, 0.28);
+    --surface-glass: rgba(235, 248, 255, 0.03);
+    --surface-hover: rgba(235, 248, 255, 0.06);
 
     /* Shadows */
-    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
-    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
-    --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.5);
-    --shadow-glow: 0 0 60px rgba(0, 240, 255, 0.15);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+    --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.45);
+    --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.55);
+    --shadow-glow: 0 0 60px rgba(249, 92, 78, 0.16);
 
     /* Spacing */
     --spacing-xs: 0.5rem;
@@ -101,29 +102,31 @@ body {
    LIGHT MODE
    =================================== */
 [data-theme='light'] {
-    --bg-primary: #fafafa;
+    --bg-primary: #ebf8ff;
     --bg-secondary: #ffffff;
-    --bg-tertiary: #f4f4f5;
+    --bg-tertiary: #dff1fb;
     --bg-elevated: #ffffff;
 
-    --accent-primary: #0891b2;
-    --accent-secondary: #7c3aed;
-    --accent-gradient: linear-gradient(135deg, #0891b2 0%, #7c3aed 100%);
+    --accent-primary: #d94133;
+    --accent-solid: #d94133;
+    --accent-secondary: #13768f;
+    --accent-tertiary: #fa8154;
+    --accent-gradient: linear-gradient(135deg, #fa8154 0%, #d94133 55%, #13768f 100%);
 
-    --text-primary: #09090b;
-    --text-secondary: #52525b;
-    --text-tertiary: #71717a;
-    --text-muted: #a1a1aa;
+    --text-primary: #111920;
+    --text-secondary: #3f4f5c;
+    --text-tertiary: #5a6c7a;
+    --text-muted: #8496a4;
 
-    --border-color: rgba(0, 0, 0, 0.08);
-    --border-hover: rgba(0, 0, 0, 0.15);
-    --surface-glass: rgba(0, 0, 0, 0.02);
-    --surface-hover: rgba(0, 0, 0, 0.04);
+    --border-color: rgba(19, 118, 143, 0.13);
+    --border-hover: rgba(217, 65, 51, 0.28);
+    --surface-glass: rgba(19, 118, 143, 0.04);
+    --surface-hover: rgba(19, 118, 143, 0.07);
 
-    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
-    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
-    --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.12);
-    --shadow-glow: 0 0 60px rgba(8, 145, 178, 0.1);
+    --shadow-sm: 0 1px 2px rgba(17, 25, 32, 0.05);
+    --shadow-md: 0 4px 12px rgba(17, 25, 32, 0.08);
+    --shadow-lg: 0 12px 40px rgba(17, 25, 32, 0.12);
+    --shadow-glow: 0 0 60px rgba(249, 92, 78, 0.12);
 }
 
 /* Smooth Theme Transition */
@@ -283,14 +286,15 @@ a:hover {
 }
 
 .btn-accent {
-    background: var(--accent-gradient);
-    color: #000;
+    background: linear-gradient(135deg, #fa8154 0%, #e2493b 100%);
+    color: #ffffff;
     font-weight: 700;
 }
 
 .btn-accent:hover {
     transform: translateY(-2px);
-    box-shadow: 0 10px 40px rgba(0, 240, 255, 0.3);
+    box-shadow: 0 10px 40px rgba(249, 92, 78, 0.34);
+    color: #ffffff;
 }
 
 /* ===================================
@@ -390,12 +394,12 @@ a:hover {
    =================================== */
 ::selection {
     background: var(--accent-primary);
-    color: #000;
+    color: #ffffff;
 }
 
 ::-moz-selection {
     background: var(--accent-primary);
-    color: #000;
+    color: #ffffff;
 }
 
 /* ===================================

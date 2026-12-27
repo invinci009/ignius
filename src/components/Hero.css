@@ -41,16 +41,16 @@
     background: var(--accent-primary);
     top: -200px;
     right: -100px;
-    opacity: 0.15;
+    opacity: 0.18;
 }
 
 .orb-2 {
-    width: 500px;
-    height: 500px;
+    width: 520px;
+    height: 520px;
     background: var(--accent-secondary);
     bottom: -150px;
     left: -100px;
-    opacity: 0.1;
+    opacity: 0.22;
 }
 
 .orb-3 {
@@ -100,7 +100,10 @@
 }
 
 .hero-title .highlight {
-    color: var(--accent-primary);
+    background: linear-gradient(135deg, #fa8154 0%, #f95c4e 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
 }
 
 /* Subtitle */
@@ -131,8 +134,8 @@
 }
 
 .hero-cta .btn-primary:hover {
-    background: var(--accent-primary);
-    color: #000;
+    background: var(--accent-solid);
+    color: #ffffff;
     transform: translateY(-2px);
 }
 

@@ -47,7 +47,14 @@ const Navbar = () => {
             <div className="container">
                 <div className="navbar-content">
                     <button onClick={scrollToTop} className="navbar-logo">
-                        IGNIUS <span className="accent">STUDIOS</span>
+                        <img
+                            src="/logo-mark.png"
+                            alt="Ignius Studios logo"
+                            className="navbar-logo-mark"
+                        />
+                        <span>
+                            IGNIUS <span className="accent">STUDIOS</span>
+                        </span>
                     </button>
 
                     <ul className="navbar-menu">
